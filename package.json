@@ -1,6 +1,6 @@
 {
   "name": "@devalxui/kova-mail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The last email toolkit you'll ever need. Send, receive, filter, auto-reply, track opens, schedule, and manage emails across Gmail, Outlook, and any IMAP/SMTP provider.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
