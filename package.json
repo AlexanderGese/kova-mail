@@ -1,0 +1,74 @@
+{
+  "name": "@devalxui/kova-mail",
+  "version": "1.0.0",
+  "description": "The last email toolkit you'll ever need. Send, receive, filter, auto-reply, track opens, schedule, and manage emails across Gmail, Outlook, and any IMAP/SMTP provider.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "dev": "tsx watch src/index.ts",
+    "test": "tsx test/index.ts"
+  },
+  "keywords": [
+    "email",
+    "smtp",
+    "imap",
+    "gmail",
+    "outlook",
+    "microsoft-graph",
+    "mail",
+    "bulk-email",
+    "email-templates",
+    "email-tracking",
+    "auto-reply",
+    "email-filter",
+    "email-scheduler",
+    "nodemailer",
+    "marketing",
+    "crm",
+    "outreach",
+    "cold-email",
+    "transactional-email"
+  ],
+  "author": "KOVA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexanderGese/kova-mail"
+  },
+  "homepage": "https://github.com/AlexanderGese/kova-mail#readme",
+  "bugs": {
+    "url": "https://github.com/AlexanderGese/kova-mail/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "kova-mail": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.7.0",
+    "nodemailer": "^6.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
